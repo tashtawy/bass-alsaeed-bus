@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tashtawy.github.io/bass-alsaeed-bus/sitemap.xml
